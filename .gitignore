@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+spark-warehouse/
+metastore_db/
+*.pyc
+# keep raw CSVs out of git if you prefer a small repo; uncomment:
+# data/raw/*.csv
+# data/processed/

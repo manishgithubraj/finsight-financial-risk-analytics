@@ -1,0 +1,301 @@
+merchant_id,merchant_name,category,city
+1,Electronics Hub 001,Electronics,Bengaluru
+2,Healthcare Hub 002,Healthcare,Pune
+3,Fuel Hub 003,Fuel,Delhi
+4,Fuel Hub 004,Fuel,Kolkata
+5,Entertainment Hub 005,Entertainment,Lucknow
+6,Shopping Hub 006,Shopping,Lucknow
+7,Electronics Hub 007,Electronics,Hyderabad
+8,Groceries Hub 008,Groceries,Delhi
+9,Utilities Hub 009,Utilities,Mumbai
+10,Entertainment Hub 010,Entertainment,Chennai
+11,Shopping Hub 011,Shopping,Mumbai
+12,Education Hub 012,Education,Kochi
+13,Healthcare Hub 013,Healthcare,Jaipur
+14,Food Hub 014,Food Delivery,Mumbai
+15,Healthcare Hub 015,Healthcare,Bengaluru
+16,Shopping Hub 016,Shopping,Jaipur
+17,Food Hub 017,Food Delivery,Mumbai
+18,Electronics Hub 018,Electronics,Pune
+19,Shopping Hub 019,Shopping,Mumbai
+20,Shopping Hub 020,Shopping,Hyderabad
+21,Electronics Hub 021,Electronics,Pune
+22,Utilities Hub 022,Utilities,Jaipur
+23,Fuel Hub 023,Fuel,Pune
+24,Food Hub 024,Food Delivery,Bengaluru
+25,Electronics Hub 025,Electronics,Delhi
+26,Travel Hub 026,Travel,Hyderabad
+27,Shopping Hub 027,Shopping,Bengaluru
+28,Shopping Hub 028,Shopping,Hyderabad
+29,Shopping Hub 029,Shopping,Kolkata
+30,Entertainment Hub 030,Entertainment,Bengaluru
+31,Fuel Hub 031,Fuel,Mumbai
+32,Groceries Hub 032,Groceries,Pune
+33,Groceries Hub 033,Groceries,Mumbai
+34,Utilities Hub 034,Utilities,Mumbai
+35,Electronics Hub 035,Electronics,Delhi
+36,Food Hub 036,Food Delivery,Mumbai
+37,Groceries Hub 037,Groceries,Mumbai
+38,Fuel Hub 038,Fuel,Delhi
+39,Travel Hub 039,Travel,Jaipur
+40,Healthcare Hub 040,Healthcare,Pune
+41,Utilities Hub 041,Utilities,Delhi
+42,Travel Hub 042,Travel,Hyderabad
+43,Shopping Hub 043,Shopping,Mumbai
+44,Electronics Hub 044,Electronics,Pune
+45,Entertainment Hub 045,Entertainment,Jaipur
+46,Travel Hub 046,Travel,Indore
+47,Shopping Hub 047,Shopping,Bengaluru
+48,Education Hub 048,Education,Jaipur
+49,Food Hub 049,Food Delivery,Lucknow
+50,Travel Hub 050,Travel,Pune
+51,Shopping Hub 051,Shopping,Hyderabad
+52,Groceries Hub 052,Groceries,Bengaluru
+53,Education Hub 053,Education,Mumbai
+54,Shopping Hub 054,Shopping,Lucknow
+55,Food Hub 055,Food Delivery,Hyderabad
+56,Shopping Hub 056,Shopping,Chennai
+57,Groceries Hub 057,Groceries,Mumbai
+58,Food Hub 058,Food Delivery,Hyderabad
+59,Groceries Hub 059,Groceries,Indore
+60,Groceries Hub 060,Groceries,Delhi
+61,Shopping Hub 061,Shopping,Mumbai
+62,Healthcare Hub 062,Healthcare,Bengaluru
+63,Fuel Hub 063,Fuel,Ahmedabad
+64,Utilities Hub 064,Utilities,Delhi
+65,Fuel Hub 065,Fuel,Bengaluru
+66,Utilities Hub 066,Utilities,Bengaluru
+67,Healthcare Hub 067,Healthcare,Mumbai
+68,Groceries Hub 068,Groceries,Ahmedabad
+69,Healthcare Hub 069,Healthcare,Mumbai
+70,Healthcare Hub 070,Healthcare,Mumbai
+71,Electronics Hub 071,Electronics,Delhi
+72,Food Hub 072,Food Delivery,Pune
+73,Education Hub 073,Education,Chennai
+74,Food Hub 074,Food Delivery,Chennai
+75,Shopping Hub 075,Shopping,Kolkata
+76,Food Hub 076,Food Delivery,Chennai
+77,Utilities Hub 077,Utilities,Bengaluru
+78,Food Hub 078,Food Delivery,Jaipur
+79,Food Hub 079,Food Delivery,Delhi
+80,Shopping Hub 080,Shopping,Bengaluru
+81,Food Hub 081,Food Delivery,Bengaluru
+82,Groceries Hub 082,Groceries,Mumbai
+83,Shopping Hub 083,Shopping,Jaipur
+84,Utilities Hub 084,Utilities,Mumbai
+85,Utilities Hub 085,Utilities,Hyderabad
+86,Fuel Hub 086,Fuel,Bengaluru
+87,Fuel Hub 087,Fuel,Bengaluru
+88,Entertainment Hub 088,Entertainment,Delhi
+89,Healthcare Hub 089,Healthcare,Mumbai
+90,Education Hub 090,Education,Ahmedabad
+91,Fuel Hub 091,Fuel,Kolkata
+92,Travel Hub 092,Travel,Chennai
+93,Food Hub 093,Food Delivery,Bengaluru
+94,Electronics Hub 094,Electronics,Lucknow
+95,Shopping Hub 095,Shopping,Pune
+96,Shopping Hub 096,Shopping,Hyderabad
+97,Entertainment Hub 097,Entertainment,Mumbai
+98,Utilities Hub 098,Utilities,Bengaluru
+99,Utilities Hub 099,Utilities,Kolkata
+100,Education Hub 100,Education,Mumbai
+101,Groceries Hub 101,Groceries,Bengaluru
+102,Electronics Hub 102,Electronics,Kochi
+103,Groceries Hub 103,Groceries,Delhi
+104,Travel Hub 104,Travel,Kochi
+105,Food Hub 105,Food Delivery,Kolkata
+106,Fuel Hub 106,Fuel,Jaipur
+107,Groceries Hub 107,Groceries,Mumbai
+108,Groceries Hub 108,Groceries,Pune
+109,Shopping Hub 109,Shopping,Chennai
+110,Food Hub 110,Food Delivery,Bengaluru
+111,Groceries Hub 111,Groceries,Bengaluru
+112,Entertainment Hub 112,Entertainment,Delhi
+113,Groceries Hub 113,Groceries,Jaipur
+114,Education Hub 114,Education,Indore
+115,Electronics Hub 115,Electronics,Jaipur
+116,Shopping Hub 116,Shopping,Chennai
+117,Groceries Hub 117,Groceries,Indore
+118,Entertainment Hub 118,Entertainment,Kolkata
+119,Electronics Hub 119,Electronics,Mumbai
+120,Groceries Hub 120,Groceries,Indore
+121,Travel Hub 121,Travel,Kochi
+122,Groceries Hub 122,Groceries,Lucknow
+123,Groceries Hub 123,Groceries,Kolkata
+124,Electronics Hub 124,Electronics,Jaipur
+125,Entertainment Hub 125,Entertainment,Indore
+126,Groceries Hub 126,Groceries,Bengaluru
+127,Groceries Hub 127,Groceries,Indore
+128,Food Hub 128,Food Delivery,Chennai
+129,Travel Hub 129,Travel,Pune
+130,Food Hub 130,Food Delivery,Mumbai
+131,Fuel Hub 131,Fuel,Hyderabad
+132,Travel Hub 132,Travel,Ahmedabad
+133,Education Hub 133,Education,Delhi
+134,Shopping Hub 134,Shopping,Delhi
+135,Fuel Hub 135,Fuel,Chennai
+136,Travel Hub 136,Travel,Mumbai
+137,Entertainment Hub 137,Entertainment,Pune
+138,Groceries Hub 138,Groceries,Indore
+139,Travel Hub 139,Travel,Hyderabad
+140,Groceries Hub 140,Groceries,Jaipur
+141,Shopping Hub 141,Shopping,Jaipur
+142,Utilities Hub 142,Utilities,Chennai
+143,Electronics Hub 143,Electronics,Pune
+144,Electronics Hub 144,Electronics,Mumbai
+145,Travel Hub 145,Travel,Hyderabad
+146,Groceries Hub 146,Groceries,Pune
+147,Healthcare Hub 147,Healthcare,Mumbai
+148,Food Hub 148,Food Delivery,Jaipur
+149,Entertainment Hub 149,Entertainment,Kolkata
+150,Fuel Hub 150,Fuel,Jaipur
+151,Shopping Hub 151,Shopping,Bengaluru
+152,Food Hub 152,Food Delivery,Hyderabad
+153,Education Hub 153,Education,Delhi
+154,Electronics Hub 154,Electronics,Mumbai
+155,Electronics Hub 155,Electronics,Kochi
+156,Shopping Hub 156,Shopping,Delhi
+157,Groceries Hub 157,Groceries,Delhi
+158,Food Hub 158,Food Delivery,Jaipur
+159,Travel Hub 159,Travel,Indore
+160,Utilities Hub 160,Utilities,Mumbai
+161,Groceries Hub 161,Groceries,Delhi
+162,Travel Hub 162,Travel,Bengaluru
+163,Fuel Hub 163,Fuel,Kochi
+164,Electronics Hub 164,Electronics,Kolkata
+165,Entertainment Hub 165,Entertainment,Bengaluru
+166,Fuel Hub 166,Fuel,Delhi
+167,Fuel Hub 167,Fuel,Bengaluru
+168,Electronics Hub 168,Electronics,Pune
+169,Entertainment Hub 169,Entertainment,Bengaluru
+170,Entertainment Hub 170,Entertainment,Mumbai
+171,Groceries Hub 171,Groceries,Bengaluru
+172,Food Hub 172,Food Delivery,Hyderabad
+173,Groceries Hub 173,Groceries,Kolkata
+174,Food Hub 174,Food Delivery,Delhi
+175,Groceries Hub 175,Groceries,Mumbai
+176,Electronics Hub 176,Electronics,Mumbai
+177,Groceries Hub 177,Groceries,Mumbai
+178,Travel Hub 178,Travel,Mumbai
+179,Travel Hub 179,Travel,Bengaluru
+180,Shopping Hub 180,Shopping,Kochi
+181,Groceries Hub 181,Groceries,Bengaluru
+182,Travel Hub 182,Travel,Indore
+183,Shopping Hub 183,Shopping,Chennai
+184,Fuel Hub 184,Fuel,Chennai
+185,Electronics Hub 185,Electronics,Delhi
+186,Shopping Hub 186,Shopping,Delhi
+187,Food Hub 187,Food Delivery,Lucknow
+188,Travel Hub 188,Travel,Bengaluru
+189,Electronics Hub 189,Electronics,Pune
+190,Healthcare Hub 190,Healthcare,Mumbai
+191,Food Hub 191,Food Delivery,Kochi
+192,Utilities Hub 192,Utilities,Kochi
+193,Shopping Hub 193,Shopping,Bengaluru
+194,Food Hub 194,Food Delivery,Mumbai
+195,Groceries Hub 195,Groceries,Kolkata
+196,Shopping Hub 196,Shopping,Hyderabad
+197,Education Hub 197,Education,Ahmedabad
+198,Groceries Hub 198,Groceries,Hyderabad
+199,Food Hub 199,Food Delivery,Hyderabad
+200,Travel Hub 200,Travel,Delhi
+201,Travel Hub 201,Travel,Pune
+202,Electronics Hub 202,Electronics,Mumbai
+203,Food Hub 203,Food Delivery,Hyderabad
+204,Fuel Hub 204,Fuel,Delhi
+205,Education Hub 205,Education,Pune
+206,Utilities Hub 206,Utilities,Pune
+207,Food Hub 207,Food Delivery,Mumbai
+208,Groceries Hub 208,Groceries,Delhi
+209,Fuel Hub 209,Fuel,Pune
+210,Fuel Hub 210,Fuel,Pune
+211,Shopping Hub 211,Shopping,Lucknow
+212,Electronics Hub 212,Electronics,Delhi
+213,Shopping Hub 213,Shopping,Bengaluru
+214,Healthcare Hub 214,Healthcare,Pune
+215,Food Hub 215,Food Delivery,Lucknow
+216,Shopping Hub 216,Shopping,Delhi
+217,Food Hub 217,Food Delivery,Kolkata
+218,Shopping Hub 218,Shopping,Pune
+219,Entertainment Hub 219,Entertainment,Kolkata
+220,Groceries Hub 220,Groceries,Bengaluru
+221,Education Hub 221,Education,Pune
+222,Shopping Hub 222,Shopping,Pune
+223,Healthcare Hub 223,Healthcare,Jaipur
+224,Fuel Hub 224,Fuel,Mumbai
+225,Groceries Hub 225,Groceries,Lucknow
+226,Groceries Hub 226,Groceries,Ahmedabad
+227,Food Hub 227,Food Delivery,Mumbai
+228,Education Hub 228,Education,Kochi
+229,Groceries Hub 229,Groceries,Lucknow
+230,Shopping Hub 230,Shopping,Indore
+231,Travel Hub 231,Travel,Bengaluru
+232,Electronics Hub 232,Electronics,Delhi
+233,Travel Hub 233,Travel,Kolkata
+234,Groceries Hub 234,Groceries,Bengaluru
+235,Healthcare Hub 235,Healthcare,Hyderabad
+236,Food Hub 236,Food Delivery,Delhi
+237,Food Hub 237,Food Delivery,Hyderabad
+238,Entertainment Hub 238,Entertainment,Jaipur
+239,Groceries Hub 239,Groceries,Mumbai
+240,Food Hub 240,Food Delivery,Mumbai
+241,Healthcare Hub 241,Healthcare,Delhi
+242,Travel Hub 242,Travel,Bengaluru
+243,Groceries Hub 243,Groceries,Bengaluru
+244,Electronics Hub 244,Electronics,Jaipur
+245,Electronics Hub 245,Electronics,Jaipur
+246,Entertainment Hub 246,Entertainment,Jaipur
+247,Shopping Hub 247,Shopping,Mumbai
+248,Groceries Hub 248,Groceries,Ahmedabad
+249,Fuel Hub 249,Fuel,Indore
+250,Food Hub 250,Food Delivery,Delhi
+251,Groceries Hub 251,Groceries,Hyderabad
+252,Utilities Hub 252,Utilities,Delhi
+253,Electronics Hub 253,Electronics,Chennai
+254,Fuel Hub 254,Fuel,Pune
+255,Fuel Hub 255,Fuel,Jaipur
+256,Shopping Hub 256,Shopping,Hyderabad
+257,Food Hub 257,Food Delivery,Bengaluru
+258,Utilities Hub 258,Utilities,Chennai
+259,Shopping Hub 259,Shopping,Lucknow
+260,Electronics Hub 260,Electronics,Delhi
+261,Utilities Hub 261,Utilities,Bengaluru
+262,Shopping Hub 262,Shopping,Bengaluru
+263,Groceries Hub 263,Groceries,Delhi
+264,Utilities Hub 264,Utilities,Chennai
+265,Shopping Hub 265,Shopping,Pune
+266,Groceries Hub 266,Groceries,Bengaluru
+267,Fuel Hub 267,Fuel,Hyderabad
+268,Travel Hub 268,Travel,Pune
+269,Utilities Hub 269,Utilities,Bengaluru
+270,Utilities Hub 270,Utilities,Mumbai
+271,Education Hub 271,Education,Bengaluru
+272,Groceries Hub 272,Groceries,Bengaluru
+273,Shopping Hub 273,Shopping,Hyderabad
+274,Healthcare Hub 274,Healthcare,Lucknow
+275,Education Hub 275,Education,Indore
+276,Entertainment Hub 276,Entertainment,Delhi
+277,Electronics Hub 277,Electronics,Pune
+278,Education Hub 278,Education,Mumbai
+279,Fuel Hub 279,Fuel,Lucknow
+280,Utilities Hub 280,Utilities,Hyderabad
+281,Food Hub 281,Food Delivery,Ahmedabad
+282,Shopping Hub 282,Shopping,Bengaluru
+283,Food Hub 283,Food Delivery,Bengaluru
+284,Shopping Hub 284,Shopping,Kochi
+285,Shopping Hub 285,Shopping,Mumbai
+286,Electronics Hub 286,Electronics,Lucknow
+287,Food Hub 287,Food Delivery,Pune
+288,Shopping Hub 288,Shopping,Indore
+289,Healthcare Hub 289,Healthcare,Kolkata
+290,Education Hub 290,Education,Hyderabad
+291,Food Hub 291,Food Delivery,Bengaluru
+292,Groceries Hub 292,Groceries,Hyderabad
+293,Groceries Hub 293,Groceries,Mumbai
+294,Education Hub 294,Education,Hyderabad
+295,Travel Hub 295,Travel,Mumbai
+296,Healthcare Hub 296,Healthcare,Mumbai
+297,Groceries Hub 297,Groceries,Bengaluru
+298,Food Hub 298,Food Delivery,Kochi
+299,Food Hub 299,Food Delivery,Chennai
+300,Healthcare Hub 300,Healthcare,Bengaluru
