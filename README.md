@@ -54,8 +54,3 @@ MySQL 8 + Workbench, Python (pandas, numpy, scikit-learn, matplotlib, seaborn), 
 - **Account balance is a snapshot** and does not reconcile to transactions.
 - Verified in my environment: data generation, FK integrity, all 27 queries (run via a MySQL-to-DuckDB translation, not on a live MySQL server), the notebook, and the PySpark pipeline (local Spark, not on Databricks itself). **Not verified:** MySQL load on your machine, Power BI file and DAX, Databricks Free Edition run.
 
-## My results (fill in after you run everything)
-- [ ] MySQL row counts match
-- [ ] Q1 matches 113774 / 468341083.09 / 4116.42
-- [ ] Power BI measures match the expected table
-- [ ] Screenshots added to `docs/`
